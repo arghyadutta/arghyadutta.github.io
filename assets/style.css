@@ -1,6 +1,6 @@
 :root {
-    --color-text: #1f1f1f;
-    --color-bg: #f5f3ee7d;
+    --color-text: #000000;
+    --color-bg: #ffffff;
     --color-muted: #7a7060;
     --color-accent: #2d4a3e;
     --color-link: #004aba;
@@ -126,7 +126,7 @@ tr:nth-child(even) {
 
 blockquote {
     font-style: italic;
-    background-color: #f9f9f9;
+    /* background-color: #f9f9f9; */
     color: var(--color-text);
     border-left: 6px solid var(--color-accent);
     margin: 2em auto;
